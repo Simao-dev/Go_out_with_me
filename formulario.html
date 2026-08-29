@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Out With Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="cont-opcao" id="">
+            <h2>Quando você está livre?</h2>
+            <form action="" class="">
+                <label class="input-label" for="data">Qual dia?</label>
+                <input type="date" name="data" id="data" class="menu-select" required>
+            </form>
+            <div class="" id="interacao">
+
+            </div>
+        </div>
+        <select class="menu-select" id="menu-select" required>
+            <option value="" disabled selected>Escolha uma opção</option>
+            <option value="1">18:00</option>
+            <option value="2">19:00</option>
+            <option value="3">20:00</option>
+            <option value="4">21:00</option>
+        </select>
+
+        <div class="marcar">
+            <button id="marcar" onclick="enviar()" >Marcar</button>
+        </div>
+    </main>
+    <div class="modal" id="modal">
+        <div class="modal-paragrafo">
+            <h2>Não está esquecendo de algo?</h2>
+            <button class="buttonrosa" id="fechar" onclick="fecharModal()">OK</button>
+        </div>
+    </div>  
+    <script src="script.js"></script>
+</body>
+</html>

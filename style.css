@@ -1,0 +1,144 @@
+* {
+  margin: 0 auto;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fdf4f5 0%, #ff9ec3 100%);
+}
+.gato{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.gato img{
+  width: 200px;
+  border-radius: 50%;
+  margin: 40px;
+}
+
+.text{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.content {
+  margin: 10%;
+}
+
+.content button {
+  color: #fff1e8;
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#sim {
+  background-color: #e85d75;
+  transition: box-shadow 0.3s ease; 
+}
+
+#sim:hover{
+  box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.3);
+}
+
+#nao {
+  transform: translate(0, 0);
+  transition: transform 0.3s ease;
+  background-color: #3a1f2b;
+  position: relative;
+  z-index: 100;
+}
+
+#nao:hover {
+  box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.3);
+  transform: translate(0px, 0px);
+}
+
+.cont-opcao {
+  display: flex;
+  flex-direction: column;
+}
+.menu-select{
+  margin: 20px;
+  color: black;
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label{
+  font-size: 20px;
+}
+
+.marcar button{
+  background-color: #e85d75;
+  border-radius: 5px;
+  border:none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease; 
+}
+
+.marcar:hover {
+  box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.3);
+}
+
+/* Modal styles */
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.modal-paragrafo {
+  background-color: #a39b9b; 
+  margin: 15% auto; 
+  padding: 20px;
+  border-radius: 5px;
+  border: 1px solid #888;
+  width: 80%;
+  height: 20%; 
+  max-width: 400px; 
+  text-align: center;
+}
+
+.buttonrosa {
+  margin-top: 40px;
+  background-color: #e85d75; 
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease; 
+}
